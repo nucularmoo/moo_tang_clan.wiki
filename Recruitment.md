@@ -4,7 +4,7 @@ Our recruitment process works as follows:
 
 2. You realize you have found what you have always been looking for in World of Warcraft.
 
-3. You apply to the <Moo Tang Clan> using the guild recruitment tool.
+3. You apply to the \<Moo Tang Clan\> using the guild recruitment tool.
 
 4. You will receive an invite to the guild which you may accept at your own accordance.
 
