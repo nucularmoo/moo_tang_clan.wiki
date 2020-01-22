@@ -27,7 +27,7 @@ The Tang Herd are the majority of the members of the guild. They have proven the
 
 **Young Moo**
 
-The fledgeling rank of <Moo Tang Clan>. We are not expecting you to slave for us, we are just checking you out while you're checking us out, doing whatever you normally do in a guild. This is the highest rank attainable for social players unless future changes are implemented.
+The fledgeling rank of \<Moo Tang Clan\>. We are not expecting you to slave for us, we are just checking you out while you're checking us out, doing whatever you normally do in a guild. This is the highest rank attainable for social players unless future changes are implemented.
 
 **Alt**
 
