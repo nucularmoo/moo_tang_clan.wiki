@@ -31,7 +31,7 @@ The fledgeling rank of <Moo Tang Clan>. We are not expecting you to slave for us
 
 **Alt**
 
-This is the rank for any alts of any players below the **Tang Posse* rank. It is important to keep track of the name of the player/main in the player note of these characters.
+This is the rank for any alts of any players below the **Tang Posse** rank. It is important to keep track of the name of the player/main in the player note of these characters.
 
 **Tiny Moo**
 
